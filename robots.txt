@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /area-privada.html
+Sitemap: https://www.piapaolasierra.com/sitemap.xml
